@@ -1,0 +1,12 @@
+{
+  "name": "ai-market-analyst",
+  "version": "1.0.0",
+  "description": "An AI agent to analyze market research reports.",
+  "private": true,
+  "scripts": {
+    "start": "serve -s ."
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  }
+}

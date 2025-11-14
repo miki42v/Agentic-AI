@@ -1,0 +1,5 @@
+{
+  "name": "AI Market Analyst Agent",
+  "description": "An AI agent that ingests a market research document to perform general Q&A, summarize findings, and extract structured data based on user queries.",
+  "requestFramePermissions": []
+}
